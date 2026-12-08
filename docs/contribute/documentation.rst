@@ -254,7 +254,7 @@ Once all suggestions are addressed, both maintainers will approve the PR. **Afte
 is approved, there may be a delay before merge.** The maintainers might need time to
 coordinate the PR with other active developments.
 
-After approval, **don't** force-push to your branch. It's difficult for the maintainers
+After approval, **do not** force-push to your branch. It's difficult for the maintainers
 to see whether any additional changes mixed into the push.
 
 Once the PR is merged, your work is complete.
