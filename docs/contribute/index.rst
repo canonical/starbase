@@ -1,3 +1,5 @@
+.. TODO: Replace all instances of 'Starcraft' with your project's name.
+
 .. meta::
     :description: View the contribution process and ways to contribute to Starcraft. Discover the expectations and benefits of contributing.
 
@@ -47,7 +49,9 @@ terms. If you agree and sign it, your code can be incorporated into the reposito
 Open source license
 ~~~~~~~~~~~~~~~~~~~
 
-Starcraft is licensed under `GPL-3.0
+.. TODO: Update the license string and URL to match your project's license.
+
+Starcraft is licensed under `LGPL-3.0
 <https://github.com/canonical/starbase/blob/main/LICENSE>`__.
 
 
