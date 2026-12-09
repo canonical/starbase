@@ -40,3 +40,4 @@ and constructive feedback.
     :hidden:
 
     release-notes/index
+    contribute/index

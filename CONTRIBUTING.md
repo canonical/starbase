@@ -96,7 +96,7 @@ Starbase.
 
 ### Research the topic
 
-All significant work in Starbase should be tied to an existing issue or ticket.
+All work in Starbase must be tied to an existing issue or ticket.
 
 Once you find an issue that you'd like to work on, it's best to reach out so that a
 Starbase maintainer can assign the ticket to you before starting. This process varies
